@@ -1,17 +1,19 @@
 # 你好，我是石国林 👋
 
-北京交通大学计算机技术硕士在读，主要做 **Java 后端和 AI Agent 应用开发**。我擅长把业务需求拆成可验证的模块，设计服务接口和异步流程，并通过日志、测试和评测定位问题。
+北京交通大学计算机技术硕士在读，主要方向是 **Java 后端与 AI Agent 开发**。擅长微服务接口设计、异步任务编排和问题排查，具备多 Agent 协作、模型微调与自动化评测实践经验。
 
-## 技术栈
+## 技术栈与实践
 
-- **后端与微服务** · Java、Python、Spring Boot、Spring Cloud Alibaba、Gateway、Nacos、OpenFeign
-- **数据与中间件** · MySQL、Redis、Caffeine、RabbitMQ、Elasticsearch
-- **AI Agent** · Function Calling、MCP 工具接入、多 Agent 编排、上下文与记忆管理、RAG 评测
+- **Java 后端**｜Java、Python、Spring Boot、Spring Cloud Alibaba、Nacos、OpenFeign。具备微服务拆分、高并发下单和异步任务处理经验。
+- **数据与中间件**｜MySQL、Redis、Caffeine、RabbitMQ、Elasticsearch。实践过多级缓存、消息幂等、库存对账与全文检索。
+- **AI Agent 开发**｜Function Calling、MCP、多 Agent 编排、上下文与记忆管理、RAG。具备工具调用、运行链路追踪和自动化回归经验。
+- **模型微调与评测**｜具备面向业务任务的模型微调实践，了解训练数据整理、指令样本构造、训练验证及微调前后对比流程。结合准确率、召回率、Hit Rate 和 MRR 评估任务表现，并通过错误样本分析定位问题。
+- **机器学习与深度学习**｜掌握分类、回归、决策树与集成学习等基础方法，理解交叉验证、过拟合与正则化。熟悉反向传播、损失函数和梯度优化，理解 CNN、注意力机制与 Transformer 的基本原理。
 
 ## 代表项目
 
-**黑马点评 Plus｜本地生活平台微服务改造**  
-用 Redis Lua 与 RabbitMQ 实现库存预扣和异步下单，通过库存对账处理差异。基于 DeepSeek Function Calling 提取自然语言中的区域、预算和类目，复用 Elasticsearch 完成商户检索。
-
 **PsyFlow｜多 Agent 心理健康服务平台**  
-设计统一的 Agent 运行层，编排任务分发、工具调用、安全审查和异步执行，并记录运行轨迹。构建自动化评测，在 100 条意图样本上取得 96% 的总体准确率和 93% 的高风险意图召回率。
+设计统一的 Agent 运行层，编排任务分发、工具调用、安全审查与异步执行。构建意图识别和 RAG 自动化评测，在 100 条意图样本上取得 96% 的总体准确率和 93% 的高风险意图召回率。RAG 检索命中率为 96.67%，MRR 为 0.9083。
+
+**黑马点评 Plus｜本地生活平台微服务改造**  
+使用 Redis Lua 与 RabbitMQ 实现库存预扣和异步下单，通过库存对账处理差异。接入 DeepSeek Function Calling，将自然语言中的区域、预算和类目转换为结构化查询条件，复用 Elasticsearch 完成商户检索。
