@@ -4,7 +4,7 @@
 
 ## 技术栈与实践
 
-- **Java 后端**｜Java、Python、Spring Boot、Spring Cloud Alibaba、Nacos、OpenFeign。具备微服务拆分、高并发下单和异步任务处理经验。
+- **多语言后端开发**｜熟悉 Java、Python、Go，掌握面向对象编程、常用数据结构与并发编程。熟悉 Java JUC、JVM、Python 异步编程以及 Go Goroutine、Channel 等并发机制，具备 RESTful API 开发、微服务架构设计及异步任务处理经验。熟悉 Spring Boot、Spring Cloud Alibaba，了解 FastAPI、Gin 等主流后端框架。
 - **数据与中间件**｜MySQL、Redis、Caffeine、RabbitMQ、Elasticsearch。实践过多级缓存、消息幂等、库存对账与全文检索。
 - **AI Agent 开发**｜Function Calling、MCP、多 Agent 编排、上下文与记忆管理、RAG。具备工具调用、运行链路追踪和自动化回归经验。
 - **模型微调与评测**｜具备面向业务任务的模型微调实践，了解训练数据整理、指令样本构造、训练验证及微调前后对比流程。结合准确率、召回率、Hit Rate 和 MRR 评估任务表现，并通过错误样本分析定位问题。
